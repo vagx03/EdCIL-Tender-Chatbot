@@ -1,4 +1,4 @@
-# EdCIL Tender Chatbot (simple extractive version)
+# EdCIL Tender Chatbot 
 
 ## What it does
 - Reads `tender.pdf`.
